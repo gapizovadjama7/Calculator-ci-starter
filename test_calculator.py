@@ -23,7 +23,7 @@ def test_divide(calc):
 
 def test_divide_by_zero(calc):
   with pytest.raises(ValueError):
-  calc.divide(5.0, 0.0)
+    calc.divide(5.0, 0.0)
 
 @pytest.mark.parametrize(
   "a, b, expected",
