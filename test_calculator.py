@@ -34,7 +34,7 @@ def test_divide_by_zero(calc):
   ],
 )
 def test_divide_parametrized(calc, a, b, expected):
-  assert calc.divide(a,b) == pytest.approx(expetred)
+  assert calc.divide(a,b) == pytest.approx(expected)
   
 @pytest.mark.parametrize(
   "a, b, expected",
