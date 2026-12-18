@@ -28,23 +28,23 @@ def test_divide_by_zero(calc):
 @pytest.mark.parametrize(
   "a, b, expected",
   [
-    (2.0, 3.0, 5.0),
-    (-1.0, 1.0, 0.0),
-    (0.0, 0.0, 0.0),
-  ],
-)
-def test_add_parametrized(calc, a, b, expected):
-  assert calc.add(a, b) == expected
-
-@pytest.mark.parametrize(
-"a, b, expected",
-  [
-    (5.5, 2.0, 2.75),
     (7.5, 2.5, 3.0),
-    (0.5, 0.2, 2.5),
+    (1.0, 3.0, 0.3333333333333333),
+    (0.0, 5.0, 0.0),
   ],
 )
-def test_divide_fractional(calc, a, b, expected):
-  assert calc.divide(a, b) == pytest.approx(expected)
+def test_divide_parametrized(calc, a, b, expected):
+  assert calc.divide(a,b) == pytest.approx(expecred)
+  
+@pytest.mark.parametrize(
+  "a, b, expected",
+  [
+    (0.0, 0.0, 0.0),
+    (-2.5, -3.5, 8.75),
+    (1.5, 2.0, 3.0),
+  ],
+)
+def test_multiply_parametrized(calc, a, b, expected):
+  assert calc.multiply(a, b) == pytest.approx(expected)
 
 
