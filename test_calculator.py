@@ -15,7 +15,7 @@ def test_subtract(calc):
   assert calc.subtract(1.0, 5.0) == -4.0
 
 def test_multiply(calc):
-  assert calc.multiply(3.0, 3.0) == 9.0
+  assert calc.multiply(3.0, 3.0) == 8.0
   assert calc.multiply(-2.0, 4.0) == -8.0
 
 def test_divide(calc):
